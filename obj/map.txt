@@ -1,0 +1,1504 @@
+Archive member included to satisfy reference by file (symbol)
+
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                              D:\zvuk\obj\sound.o (ada__real_time__Oadd)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-retide.o)
+                              D:\zvuk\obj\sound.o (ada__real_time__delays__delay_until)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o) (system__bb__board_support__time__read_clock)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o) (system__bb__cpu_primitives__install_trap_handler)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o) (system__bb__interrupts__interrupt_wrapper)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o) (system__bb__threads__queues__change_priority)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-retide.o) (system__bb__time__delay_until)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bcpcst.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o) (system__bb__cpu_primitives__context_switch_trigger__initialize_context_switch)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o) (system__tasking__initialize)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(handler.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o) (__vectors)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbprot.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o) (system__bb__protection__leave_kernel)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o) (system__bb__threads__initialize)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o) (system__bb__timing_events__execute_expired_timing_events)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o) (system__task_primitives__operations__idle)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o) (system__tasking__debug__last_task)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-elchha.o)
+                              D:\zvuk\obj\sound.o (__gnat_last_chance_handler)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o) (ada__exceptions__call_last_chance_handler_with_message)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(breakpoint_handler-cortexm.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(handler.o) (__gnat_bkpt_trap)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(g-io.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-elchha.o) (gnat__io__put__2)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-imgint.o)
+                              D:\zvuk\obj\sound.o (system__img_int__impl__image_integer)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-macres.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-elchha.o) (system__machine_reset__stop)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memcop.o)
+                              D:\zvuk\obj\sound.o (memcpy)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memset.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o) (memset)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o) (system__parameters__adjust_storage_size)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+                              b__main.o (system__secondary_stack__ss_stackIP)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(g-io.o) (system__text_io__initialize)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(start-rom.o)
+                              (_start_rom)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-semiho.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o) (system__semihosting__put)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(setup_pll.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(start-rom.o) (_ada_setup_pll)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(start-common.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(start-rom.o) (_stm32_start_common)
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-bbmcpa.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(setup_pll.o) (system__bb__mcu_parameters__pwr_initialize)
+d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_ldivmod.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o) (__aeabi_ldivmod)
+d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_uldivmod.o)
+                              D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o) (__aeabi_uldivmod)
+d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+                              d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_ldivmod.o) (__udivmoddi4)
+d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_dvmd_tls.o)
+                              d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_ldivmod.o) (__aeabi_ldiv0)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+flash            0x0000000008000000 0x0000000000100000 xr
+sram12           0x0000000020000000 0x0000000000020000 xrw
+ccm              0x0000000010000000 0x0000000000010000 rw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD main.o
+LOAD b__main.o
+LOAD D:\zvuk\obj\sound.o
+LOAD D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a
+LOAD D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a
+START GROUP
+LOAD d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a
+END GROUP
+                0x0000000000001000                _DEFAULT_STACK_SIZE = 0x1000
+
+.text           0x0000000008000000     0x39cc
+ *(.vectors)
+ .vectors       0x0000000008000000       0x14 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(start-rom.o)
+ *(.text .text.* .gnu.linkonce.t*)
+ .text          0x0000000008000014       0x10 main.o
+                0x0000000008000014                _ada_main
+ .text          0x0000000008000024       0xcc b__main.o
+                0x0000000008000024                ada_main__Tsec_default_sized_stacksBIP
+                0x0000000008000068                adainit
+                0x00000000080000c0                main
+                0x00000000080000dc                ada_main___elabb
+ .text          0x00000000080000f0      0x520 D:\zvuk\obj\sound.o
+                0x00000000080001e8                sound__initialize_sound
+                0x000000000800022c                sound__play_tone
+                0x0000000008000550                sound__stop_sound
+                0x000000000800057c                sound__play_melody
+ .text          0x0000000008000610        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+ .text.ada__real_time__Oadd__2
+                0x0000000008000610       0x58 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000610                ada__real_time__Oadd__2
+ .text.ada__real_time__Omultiply
+                0x0000000008000668       0xb4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000668                ada__real_time__Omultiply
+ .text.ada__real_time__Omultiply__2
+                0x000000000800071c       0xb4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x000000000800071c                ada__real_time__Omultiply__2
+ .text.ada__real_time__Oadd
+                0x00000000080007d0       0x58 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x00000000080007d0                ada__real_time__Oadd
+ .text.ada__real_time__Oadd__3
+                0x0000000008000828       0x28 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000828                ada__real_time__Oadd__3
+ .text.ada__real_time__Osubtract
+                0x0000000008000850       0x4c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000850                ada__real_time__Osubtract
+ .text.ada__real_time__Osubtract__2
+                0x000000000800089c       0x40 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x000000000800089c                ada__real_time__Osubtract__2
+ .text.ada__real_time__Osubtract__3
+                0x00000000080008dc       0x28 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x00000000080008dc                ada__real_time__Osubtract__3
+ .text.ada__real_time__Osubtract__4
+                0x0000000008000904       0x24 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000904                ada__real_time__Osubtract__4
+ .text.ada__real_time__Odivide
+                0x0000000008000928       0x3c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000928                ada__real_time__Odivide
+ .text.ada__real_time__Odivide__2
+                0x0000000008000964       0x34 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000964                ada__real_time__Odivide__2
+ .text.ada__real_time__clock
+                0x0000000008000998       0x50 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000998                ada__real_time__clock
+ .text.ada__real_time__microseconds
+                0x00000000080009e8       0x40 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x00000000080009e8                ada__real_time__microseconds
+ .text.ada__real_time__milliseconds
+                0x0000000008000a28       0x38 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000a28                ada__real_time__milliseconds
+ .text.ada__real_time__minutes
+                0x0000000008000a60       0x48 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000a60                ada__real_time__minutes
+ .text.ada__real_time__mul_div
+                0x0000000008000aa8       0xfc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000aa8                ada__real_time__mul_div
+ *fill*         0x0000000008000ba4        0x4 
+ .text.ada__real_time__nanoseconds
+                0x0000000008000ba8       0x4c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000ba8                ada__real_time__nanoseconds
+ .text.ada__real_time__rounded_div
+                0x0000000008000bf4       0x44 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000bf4                ada__real_time__rounded_div
+ .text.ada__real_time__seconds
+                0x0000000008000c38        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000c38                ada__real_time__seconds
+ *fill*         0x0000000008000c44        0x4 
+ .text.ada__real_time__split
+                0x0000000008000c48       0x78 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000c48                ada__real_time__split
+ .text.ada__real_time__time_of
+                0x0000000008000cc0      0x130 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000cc0                ada__real_time__time_of
+ .text.ada__real_time__to_duration
+                0x0000000008000df0       0x10 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000df0                ada__real_time__to_duration
+ .text.ada__real_time__to_time_span
+                0x0000000008000e00       0x10 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000e00                ada__real_time__to_time_span
+ .text.ada__real_time___elabb
+                0x0000000008000e10        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008000e10                ada__real_time___elabb
+ .text          0x0000000008000e14        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-retide.o)
+ .text.ada__real_time__delays__delay_until
+                0x0000000008000e14       0x30 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-retide.o)
+                0x0000000008000e14                ada__real_time__delays__delay_until
+ .text.ada__real_time__delays__to_duration
+                0x0000000008000e44        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-retide.o)
+                0x0000000008000e44                ada__real_time__delays__to_duration
+ .text          0x0000000008000e4c        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+ .text.system__bb__board_support__timer_interrupt_handler
+                0x0000000008000e4c        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000e4c                system__bb__board_support__timer_interrupt_handler
+ .text.system__bb__board_support__interrupt_handler
+                0x0000000008000e54        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000e54                system__bb__board_support__interrupt_handler
+ .text.system__bb__board_support__time__max_timer_interval
+                0x0000000008000e60        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000e60                system__bb__board_support__time__max_timer_interval
+ .text.system__bb__board_support__time__read_clock
+                0x0000000008000e68       0x40 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000e68                system__bb__board_support__time__read_clock
+ .text.system__bb__board_support__time__clear_alarm_interrupt
+                0x0000000008000ea8       0x10 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000ea8                system__bb__board_support__time__clear_alarm_interrupt
+ .text.system__bb__board_support__time__set_alarm
+                0x0000000008000eb8       0x60 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000eb8                system__bb__board_support__time__set_alarm
+ .text.system__bb__board_support__time__install_alarm_handler
+                0x0000000008000f18       0x30 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000f18                system__bb__board_support__time__install_alarm_handler
+ .text.system__bb__board_support__multiprocessors__number_of_cpus
+                0x0000000008000f48        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000f48                system__bb__board_support__multiprocessors__number_of_cpus
+ .text.system__bb__board_support__multiprocessors__current_cpu
+                0x0000000008000f4c        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000f4c                system__bb__board_support__multiprocessors__current_cpu
+ .text.system__bb__board_support__multiprocessors__poke_cpu
+                0x0000000008000f50        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000f50                system__bb__board_support__multiprocessors__poke_cpu
+ .text.system__bb__board_support__multiprocessors__start_all_cpus
+                0x0000000008000f54        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000f54                system__bb__board_support__multiprocessors__start_all_cpus
+ .text.system__bb__board_support__interrupts__install_interrupt_handler
+                0x0000000008000f58       0x6c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000f58                system__bb__board_support__interrupts__install_interrupt_handler
+ .text.system__bb__board_support__interrupts__priority_of_interrupt
+                0x0000000008000fc4       0x20 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000fc4                system__bb__board_support__interrupts__priority_of_interrupt
+ .text.system__bb__board_support__interrupts__power_down
+                0x0000000008000fe4        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000fe4                system__bb__board_support__interrupts__power_down
+ .text.system__bb__board_support__interrupts__set_current_priority
+                0x0000000008000fe8       0x18 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008000fe8                system__bb__board_support__interrupts__set_current_priority
+ .text.system__bb__board_support__sys_tick_registersIP
+                0x0000000008001000        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008001000                system__bb__board_support__sys_tick_registersIP
+ .text.system__bb__board_support__Tnvic_iserBIP
+                0x0000000008001004        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008001004                system__bb__board_support__Tnvic_iserBIP
+ .text.system__bb__board_support__TipBIP
+                0x0000000008001008        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008001008                system__bb__board_support__TipBIP
+ .text.system__bb__board_support__initialize_board
+                0x000000000800100c       0x90 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x000000000800100c                system__bb__board_support__initialize_board
+ .text.system__bb__board_support__enable_interrupt_request
+                0x000000000800109c       0x50 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x000000000800109c                system__bb__board_support__enable_interrupt_request
+ .text.system__bb__board_support__to_nvic_priority
+                0x00000000080010ec       0x14 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x00000000080010ec                system__bb__board_support__to_nvic_priority
+ .text.system__bb__board_support__to_ada_priority
+                0x0000000008001100       0x10 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008001100                system__bb__board_support__to_ada_priority
+ .text          0x0000000008001110        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+ .text.system__bb__cpu_primitives__gnat_error_handler
+                0x0000000008001110       0x74 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001110                system__bb__cpu_primitives__gnat_error_handler
+ .text.system__bb__cpu_primitives__Tcontext_bufferBIP
+                0x0000000008001184        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001184                system__bb__cpu_primitives__Tcontext_bufferBIP
+ .text.system__bb__cpu_primitives__aircr_registerIP
+                0x0000000008001188        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001188                system__bb__cpu_primitives__aircr_registerIP
+ .text.system__bb__cpu_primitives__hardware_contextIP
+                0x000000000800118c        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x000000000800118c                system__bb__cpu_primitives__hardware_contextIP
+ .text.primask  0x0000000008001190        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001190                primask
+ .text.system__bb__cpu_primitives__initialize_cpu
+                0x0000000008001198       0x88 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001198                system__bb__cpu_primitives__initialize_cpu
+ .text.system__bb__cpu_primitives__initialize_stack
+                0x0000000008001220        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001220                system__bb__cpu_primitives__initialize_stack
+ .text.system__bb__cpu_primitives__context_switch
+                0x0000000008001228        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001228                system__bb__cpu_primitives__context_switch
+ .text.system__bb__cpu_primitives__get_context
+                0x0000000008001230        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001230                system__bb__cpu_primitives__get_context
+ .text.__gnat_irq_trap
+                0x0000000008001238       0x48 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001238                __gnat_irq_trap
+ .text.__gnat_sv_call_trap
+                0x0000000008001280        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001280                __gnat_sv_call_trap
+ .text.system__bb__cpu_primitives__set_context
+                0x0000000008001288        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001288                system__bb__cpu_primitives__set_context
+ .text.__gnat_sys_tick_trap
+                0x0000000008001290       0x60 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001290                __gnat_sys_tick_trap
+ .text.system__bb__cpu_primitives__initialize_context
+                0x00000000080012f0       0x48 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x00000000080012f0                system__bb__cpu_primitives__initialize_context
+ .text.system__bb__cpu_primitives__install_error_handlers
+                0x0000000008001338       0x1c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001338                system__bb__cpu_primitives__install_error_handlers
+ .text.system__bb__cpu_primitives__install_trap_handler
+                0x0000000008001354        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001354                system__bb__cpu_primitives__install_trap_handler
+ .text.system__bb__cpu_primitives__disable_interrupts
+                0x0000000008001360        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001360                system__bb__cpu_primitives__disable_interrupts
+ .text.system__bb__cpu_primitives__enable_interrupts
+                0x0000000008001364       0x1c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001364                system__bb__cpu_primitives__enable_interrupts
+ .text.system__bb__cpu_primitives__set_selected_priority_group
+                0x0000000008001380       0x20 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008001380                system__bb__cpu_primitives__set_selected_priority_group
+ .text          0x00000000080013a0        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+ .text.system__bb__interrupts__Tinterrupt_stacksBIP
+                0x00000000080013a0        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+                0x00000000080013a0                system__bb__interrupts__Tinterrupt_stacksBIP
+ .text.system__bb__interrupts__Tinterrupt_stack_tableBIP
+                0x00000000080013a4        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+                0x00000000080013a4                system__bb__interrupts__Tinterrupt_stack_tableBIP
+ .text.system__bb__interrupts__Thandlers_tableBIP
+                0x00000000080013a8       0x18 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+                0x00000000080013a8                system__bb__interrupts__Thandlers_tableBIP
+ .text.system__bb__interrupts__attach_handler
+                0x00000000080013c0       0x34 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+                0x00000000080013c0                system__bb__interrupts__attach_handler
+ .text.system__bb__interrupts__current_interrupt
+                0x00000000080013f4       0x1c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+                0x00000000080013f4                system__bb__interrupts__current_interrupt
+ .text.system__bb__interrupts__interrupt_wrapper
+                0x0000000008001410      0x11c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+                0x0000000008001410                system__bb__interrupts__interrupt_wrapper
+ .text.system__bb__interrupts__within_interrupt_stack
+                0x000000000800152c       0x3c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+                0x000000000800152c                system__bb__interrupts__within_interrupt_stack
+ .text.system__bb__interrupts__initialize_interrupts
+                0x0000000008001568       0x1c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+                0x0000000008001568                system__bb__interrupts__initialize_interrupts
+ .text          0x0000000008001584        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+ .text.system__bb__threads__queues__change_priority
+                0x0000000008001584       0x6c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x0000000008001584                system__bb__threads__queues__change_priority
+ .text.__gnat_context_switch_needed
+                0x00000000080015f0       0x18 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x00000000080015f0                __gnat_context_switch_needed
+ .text.system__bb__threads__queues__current_priority
+                0x0000000008001608       0x1c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x0000000008001608                system__bb__threads__queues__current_priority
+ .text.system__bb__threads__queues__extract
+                0x0000000008001624       0x24 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x0000000008001624                system__bb__threads__queues__extract
+ .text.system__bb__threads__queues__first_thread
+                0x0000000008001648        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x0000000008001648                system__bb__threads__queues__first_thread
+ .text.system__bb__threads__queues__get_next_alarm_time
+                0x0000000008001654       0x20 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x0000000008001654                system__bb__threads__queues__get_next_alarm_time
+ .text.system__bb__threads__queues__insert
+                0x0000000008001674       0x8c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x0000000008001674                system__bb__threads__queues__insert
+ .text.system__bb__threads__queues__insert_alarm
+                0x0000000008001700       0x58 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x0000000008001700                system__bb__threads__queues__insert_alarm
+ .text.system__bb__threads__queues__running_thread
+                0x0000000008001758        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x0000000008001758                system__bb__threads__queues__running_thread
+ *fill*         0x0000000008001764        0x4 
+ .text.system__bb__threads__queues__wakeup_expired_alarms
+                0x0000000008001768       0xd8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x0000000008001768                system__bb__threads__queues__wakeup_expired_alarms
+ .text.system__bb__threads__queues__yield
+                0x0000000008001840       0x4c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x0000000008001840                system__bb__threads__queues__yield
+ .text          0x000000000800188c        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+ .text.system__bb__time__alarm_handler
+                0x000000000800188c      0x148 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+ .text.system__bb__time__composite_execution_timeIP
+                0x00000000080019d4        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x00000000080019d4                system__bb__time__composite_execution_timeIP
+ .text.system__bb__time__composite_timeIP
+                0x00000000080019d8        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x00000000080019d8                system__bb__time__composite_timeIP
+ .text.system__bb__time__clock
+                0x00000000080019e4       0x48 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x00000000080019e4                system__bb__time__clock
+ .text.system__bb__time__epoch
+                0x0000000008001a2c        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x0000000008001a2c                system__bb__time__epoch
+ .text.system__bb__time__get_next_timeout
+                0x0000000008001a34       0x38 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x0000000008001a34                system__bb__time__get_next_timeout
+ .text.system__bb__time__initialize_timers
+                0x0000000008001a6c       0x8c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x0000000008001a6c                system__bb__time__initialize_timers
+ .text.system__bb__time__update_alarm
+                0x0000000008001af8       0xa8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x0000000008001af8                system__bb__time__update_alarm
+ .text.system__bb__time__delay_until
+                0x0000000008001ba0       0xe0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x0000000008001ba0                system__bb__time__delay_until
+ .text.system__bb__time__Oconcat
+                0x0000000008001c80        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x0000000008001c80                system__bb__time__Oconcat
+ .text          0x0000000008001c88        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bcpcst.o)
+ .text.system__bb__cpu_primitives__context_switch_trigger__initialize_context_switch
+                0x0000000008001c88        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bcpcst.o)
+                0x0000000008001c88                system__bb__cpu_primitives__context_switch_trigger__initialize_context_switch
+ .text.system__bb__cpu_primitives__context_switch_trigger__trigger_context_switch
+                0x0000000008001c8c       0x14 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bcpcst.o)
+                0x0000000008001c8c                system__bb__cpu_primitives__context_switch_trigger__trigger_context_switch
+ .text.__gnat_pend_sv_trap
+                0x0000000008001ca0       0x48 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bcpcst.o)
+                0x0000000008001ca0                __gnat_pend_sv_trap
+ .text          0x0000000008001ce8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+ .text.system__tasking__E5sIP
+                0x0000000008001ce8        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x0000000008001ce8                system__tasking__E5sIP
+ .text.system__tasking__task_statesH
+                0x0000000008001cf0       0xa0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x0000000008001cf0                system__tasking__task_statesH
+ .text.system__tasking__activation_chainIP
+                0x0000000008001d90        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x0000000008001d90                system__tasking__activation_chainIP
+ .text.__gnat_get_secondary_stack
+                0x0000000008001d98       0x10 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x0000000008001d98                __gnat_get_secondary_stack
+ .text.system__tasking__initialize_atcb
+                0x0000000008001da8       0x34 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x0000000008001da8                system__tasking__initialize_atcb
+ .text.system__tasking__initialize
+                0x0000000008001ddc      0x140 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x0000000008001ddc                system__tasking__initialize
+ .text.system__tasking__self
+                0x0000000008001f1c        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x0000000008001f1c                system__tasking__self
+ .text.system__tasking__storage_size
+                0x0000000008001f28        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x0000000008001f28                system__tasking__storage_size
+ *fill*         0x0000000008001f30       0xd0 
+ .text          0x0000000008002000      0x194 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(handler.o)
+                0x0000000008002000                __vectors
+ .text          0x0000000008002194        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbprot.o)
+ .text.system__bb__protection__enter_kernel
+                0x0000000008002194        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbprot.o)
+                0x0000000008002194                system__bb__protection__enter_kernel
+ .text.system__bb__protection__leave_kernel
+                0x0000000008002198       0x34 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbprot.o)
+                0x0000000008002198                system__bb__protection__leave_kernel
+ .text          0x00000000080021cc        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+ .text.system__bb__threads__thread_descriptorIP
+                0x00000000080021cc        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x00000000080021cc                system__bb__threads__thread_descriptorIP
+ .text.system__bb__threads__get_affinity
+                0x00000000080021d8        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x00000000080021d8                system__bb__threads__get_affinity
+ .text.system__bb__threads__get_cpu
+                0x00000000080021e0        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x00000000080021e0                system__bb__threads__get_cpu
+ .text.system__bb__threads__get_atcb
+                0x00000000080021ec        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x00000000080021ec                system__bb__threads__get_atcb
+ .text.system__bb__threads__get_priority
+                0x00000000080021f8        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x00000000080021f8                system__bb__threads__get_priority
+ *fill*         0x00000000080021fc        0x4 
+ .text.system__bb__threads__initialize
+                0x0000000008002200      0x140 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x0000000008002200                system__bb__threads__initialize
+ .text.system__bb__threads__initialize_slave
+                0x0000000008002340       0xa4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x0000000008002340                system__bb__threads__initialize_slave
+ .text.system__bb__threads__set_atcb
+                0x00000000080023e4        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x00000000080023e4                system__bb__threads__set_atcb
+ .text.system__bb__threads__set_priority
+                0x00000000080023e8       0x1c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x00000000080023e8                system__bb__threads__set_priority
+ .text.system__bb__threads__sleep
+                0x0000000008002404       0x48 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x0000000008002404                system__bb__threads__sleep
+ .text.system__bb__threads__thread_create
+                0x000000000800244c      0x10c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x000000000800244c                system__bb__threads__thread_create
+ .text.system__bb__threads__thread_self
+                0x0000000008002558        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x0000000008002558                system__bb__threads__thread_self
+ .text.system__bb__threads__wakeup
+                0x0000000008002564       0xa4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x0000000008002564                system__bb__threads__wakeup
+ .text          0x0000000008002608        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+ .text.system__bb__timing_events___size
+                0x0000000008002608        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x0000000008002608                system__bb__timing_events___size
+ .text.system__bb__timing_events__time_of_event
+                0x0000000008002610       0x10 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x0000000008002610                system__bb__timing_events__time_of_event
+ .text.system__bb__timing_events__set_handler
+                0x0000000008002620       0xa4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x0000000008002620                system__bb__timing_events__set_handler
+ .text.system__bb__timing_events__cancel_handler
+                0x00000000080026c4       0x58 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x00000000080026c4                system__bb__timing_events__cancel_handler
+ .text.system__bb__timing_events__timing_eventIP
+                0x000000000800271c       0x1c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x000000000800271c                system__bb__timing_events__timing_eventIP
+ .text.system__bb__timing_events__execute_expired_timing_events
+                0x0000000008002738       0x70 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x0000000008002738                system__bb__timing_events__execute_expired_timing_events
+ .text.system__bb__timing_events__get_next_timeout
+                0x00000000080027a8       0x20 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x00000000080027a8                system__bb__timing_events__get_next_timeout
+ .text          0x00000000080027c8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+ .text.system__task_primitives__operations__Tidle_stacksBIP
+                0x00000000080027c8        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x00000000080027c8                system__task_primitives__operations__Tidle_stacksBIP
+ .text.system__task_primitives__operations__Tidle_stacks_tableBIP
+                0x00000000080027cc        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x00000000080027cc                system__task_primitives__operations__Tidle_stacks_tableBIP
+ .text.system__task_primitives__operations__Tidle_tasksBIP
+                0x00000000080027d0        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x00000000080027d0                system__task_primitives__operations__Tidle_tasksBIP
+ .text.system__task_primitives__operations__self
+                0x00000000080027d4        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x00000000080027d4                system__task_primitives__operations__self
+ .text.system__task_primitives__operations__sleep
+                0x00000000080027e0        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x00000000080027e0                system__task_primitives__operations__sleep
+ .text.system__task_primitives__operations__delay_until
+                0x00000000080027e4       0x1c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x00000000080027e4                system__task_primitives__operations__delay_until
+ .text.system__task_primitives__operations__monotonic_clock
+                0x0000000008002800       0x50 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x0000000008002800                system__task_primitives__operations__monotonic_clock
+ .text.system__task_primitives__operations__wakeup
+                0x0000000008002850        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x0000000008002850                system__task_primitives__operations__wakeup
+ .text.system__task_primitives__operations__set_priority
+                0x0000000008002858       0x18 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x0000000008002858                system__task_primitives__operations__set_priority
+ .text.system__task_primitives__operations__get_priority
+                0x0000000008002870        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x0000000008002870                system__task_primitives__operations__get_priority
+ .text.system__task_primitives__operations__get_affinity
+                0x0000000008002878        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x0000000008002878                system__task_primitives__operations__get_affinity
+ .text.system__task_primitives__operations__get_cpu
+                0x0000000008002884       0x10 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x0000000008002884                system__task_primitives__operations__get_cpu
+ .text.system__task_primitives__operations__get_thread_id
+                0x0000000008002894        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x0000000008002894                system__task_primitives__operations__get_thread_id
+ .text.system__task_primitives__operations__enter_task
+                0x000000000800289c       0x3c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x000000000800289c                system__task_primitives__operations__enter_task
+ .text.system__task_primitives__operations__idle
+                0x00000000080028d8       0x14 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x00000000080028d8                system__task_primitives__operations__idle
+ .text.system__task_primitives__operations__initialize_tcb
+                0x00000000080028ec        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x00000000080028ec                system__task_primitives__operations__initialize_tcb
+ .text.system__task_primitives__operations__create_task
+                0x00000000080028f0       0x34 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x00000000080028f0                system__task_primitives__operations__create_task
+ .text.system__task_primitives__operations__initialize_idle
+                0x0000000008002924       0x60 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x0000000008002924                system__task_primitives__operations__initialize_idle
+ .text.__gnat_initialize_slave
+                0x0000000008002984       0x34 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x0000000008002984                __gnat_initialize_slave
+ .text.system__task_primitives__operations__initialize
+                0x00000000080029b8       0xac D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x00000000080029b8                system__task_primitives__operations__initialize
+ .text.system__task_primitives__operations__is_task_context
+                0x0000000008002a64       0x14 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x0000000008002a64                system__task_primitives__operations__is_task_context
+ .text          0x0000000008002a78        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+ .text.system__tasking__debug__add_task_id
+                0x0000000008002a78       0x3c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+                0x0000000008002a78                system__tasking__debug__add_task_id
+ .text          0x0000000008002ab4        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-elchha.o)
+ .text.ada__exceptions__last_chance_handler__put.0
+                0x0000000008002ab4       0x20 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-elchha.o)
+ .text.__gnat_last_chance_handler
+                0x0000000008002ad4       0x5c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-elchha.o)
+                0x0000000008002ad4                __gnat_last_chance_handler
+ .text          0x0000000008002b30        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+ .text.ada__exceptions__call_last_chance_handler_with_message
+                0x0000000008002b30       0x58 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+                0x0000000008002b30                ada__exceptions__call_last_chance_handler_with_message
+ .text          0x0000000008002b88       0x20 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(breakpoint_handler-cortexm.o)
+                0x0000000008002b88                __gnat_bkpt_trap
+ .text          0x0000000008002ba8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(g-io.o)
+ .text.gnat__io__put__2
+                0x0000000008002ba8       0x44 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(g-io.o)
+                0x0000000008002ba8                gnat__io__put__2
+ .text.gnat__io__new_line
+                0x0000000008002bec       0x18 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(g-io.o)
+                0x0000000008002bec                gnat__io__new_line
+ .text.gnat__io__put
+                0x0000000008002c04       0x74 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(g-io.o)
+                0x0000000008002c04                gnat__io__put
+ .text.gnat__io__put__3
+                0x0000000008002c78       0x20 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(g-io.o)
+                0x0000000008002c78                gnat__io__put__3
+ .text.gnat__io__put_line
+                0x0000000008002c98       0x28 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(g-io.o)
+                0x0000000008002c98                gnat__io__put_line
+ .text          0x0000000008002cc0        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-imgint.o)
+ .text.system__img_int__impl__set_image_integer
+                0x0000000008002cc0       0xbc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-imgint.o)
+                0x0000000008002cc0                system__img_int__impl__set_image_integer
+ .text.system__img_int__impl__image_integer
+                0x0000000008002d7c       0x20 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-imgint.o)
+                0x0000000008002d7c                system__img_int__impl__image_integer
+ .text          0x0000000008002d9c        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-macres.o)
+ .text._exit    0x0000000008002d9c       0x18 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-macres.o)
+                0x0000000008002d9c                _exit
+ .text.abort    0x0000000008002db4        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-macres.o)
+                0x0000000008002db4                abort
+ .text.system__machine_reset__stop
+                0x0000000008002dbc        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-macres.o)
+                0x0000000008002dbc                system__machine_reset__stop
+ .text          0x0000000008002dc4        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memcop.o)
+ .text.memcpy   0x0000000008002dc4       0x6c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memcop.o)
+                0x0000000008002dc4                memcpy
+ .text          0x0000000008002e30        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memset.o)
+ .text.memset   0x0000000008002e30       0x50 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memset.o)
+                0x0000000008002e30                memset
+ .text          0x0000000008002e80        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+ .text.system__parameters__adjust_storage_size
+                0x0000000008002e80        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+                0x0000000008002e80                system__parameters__adjust_storage_size
+ .text          0x0000000008002e8c        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+ .text.system__secondary_stack__memoryIP
+                0x0000000008002e8c        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+                0x0000000008002e8c                system__secondary_stack__memoryIP
+ .text.system__secondary_stack__ss_stackIP
+                0x0000000008002e90        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+                0x0000000008002e90                system__secondary_stack__ss_stackIP
+ .text.system__secondary_stack__ss_allocate
+                0x0000000008002e94       0x60 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+                0x0000000008002e94                system__secondary_stack__ss_allocate
+ .text.system__secondary_stack__ss_get_max
+                0x0000000008002ef4       0x10 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+                0x0000000008002ef4                system__secondary_stack__ss_get_max
+ .text.system__secondary_stack__ss_init
+                0x0000000008002f04       0x6c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+                0x0000000008002f04                system__secondary_stack__ss_init
+ .text.system__secondary_stack__ss_mark
+                0x0000000008002f70        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+                0x0000000008002f70                system__secondary_stack__ss_mark
+ .text.system__secondary_stack__ss_release
+                0x0000000008002f7c        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+                0x0000000008002f7c                system__secondary_stack__ss_release
+ .text          0x0000000008002f88        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o)
+ .text.system__text_io__initialize
+                0x0000000008002f88        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o)
+                0x0000000008002f88                system__text_io__initialize
+ .text.system__text_io__is_tx_ready
+                0x0000000008002f94        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o)
+                0x0000000008002f94                system__text_io__is_tx_ready
+ .text.system__text_io__is_rx_ready
+                0x0000000008002f98        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o)
+                0x0000000008002f98                system__text_io__is_rx_ready
+ .text.system__text_io__get
+                0x0000000008002f9c        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o)
+                0x0000000008002f9c                system__text_io__get
+ .text.system__text_io__put
+                0x0000000008002fa0        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o)
+                0x0000000008002fa0                system__text_io__put
+ .text.system__text_io__use_cr_lf_for_new_line
+                0x0000000008002fa4        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o)
+                0x0000000008002fa4                system__text_io__use_cr_lf_for_new_line
+ .text          0x0000000008002fa8       0x70 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(start-rom.o)
+                0x0000000008002fa8                _start_rom
+ .text          0x0000000008003018        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-semiho.o)
+ .text.system__semihosting__TbufferBIP
+                0x0000000008003018        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-semiho.o)
+                0x0000000008003018                system__semihosting__TbufferBIP
+ .text.system__semihosting__put
+                0x000000000800301c       0x84 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-semiho.o)
+                0x000000000800301c                system__semihosting__put
+ .text.system__semihosting__put__2
+                0x00000000080030a0       0xb4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-semiho.o)
+                0x00000000080030a0                system__semihosting__put__2
+ .text.system__semihosting__get
+                0x0000000008003154       0x10 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-semiho.o)
+                0x0000000008003154                system__semihosting__get
+ .text          0x0000000008003164        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(setup_pll.o)
+ .text._ada_setup_pll
+                0x0000000008003164      0x394 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(setup_pll.o)
+                0x0000000008003164                _ada_setup_pll
+ .text          0x00000000080034f8      0x104 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(start-common.o)
+                0x00000000080034f8                _stm32_start_common
+ .text          0x00000000080035fc        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-bbmcpa.o)
+ .text.system__bb__mcu_parameters__is_pwr_stabilized
+                0x00000000080035fc       0x10 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-bbmcpa.o)
+                0x00000000080035fc                system__bb__mcu_parameters__is_pwr_stabilized
+ .text.system__bb__mcu_parameters__pwr_initialize
+                0x000000000800360c       0x10 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-bbmcpa.o)
+                0x000000000800360c                system__bb__mcu_parameters__pwr_initialize
+ .text.system__bb__mcu_parameters__pwr_overdrive_enable
+                0x000000000800361c        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-bbmcpa.o)
+                0x000000000800361c                system__bb__mcu_parameters__pwr_overdrive_enable
+ .text          0x0000000008003620       0xa0 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_ldivmod.o)
+                0x0000000008003620                __aeabi_ldivmod
+ .text          0x00000000080036c0       0x30 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_uldivmod.o)
+                0x00000000080036c0                __aeabi_uldivmod
+ .text          0x00000000080036f0      0x2d8 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+                0x00000000080036f0                __udivmoddi4
+ .text          0x00000000080039c8        0x4 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_dvmd_tls.o)
+                0x00000000080039c8                __aeabi_idiv0
+                0x00000000080039c8                __aeabi_ldiv0
+ *(.gnu.warning)
+
+.glue_7         0x00000000080039cc        0x0
+ .glue_7        0x00000000080039cc        0x0 linker stubs
+
+.glue_7t        0x00000000080039cc        0x0
+ .glue_7t       0x00000000080039cc        0x0 linker stubs
+
+.vfp11_veneer   0x00000000080039cc        0x0
+ .vfp11_veneer  0x00000000080039cc        0x0 linker stubs
+
+.v4_bx          0x00000000080039cc        0x0
+ .v4_bx         0x00000000080039cc        0x0 linker stubs
+
+.iplt           0x00000000080039cc        0x0
+ .iplt          0x00000000080039cc        0x0 main.o
+
+.ARM.extab      0x00000000080039cc        0x0
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+ .ARM.extab     0x00000000080039cc        0x0 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+                0x00000000080039cc                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__exidx_start = .)
+
+.ARM.exidx      0x00000000080039cc        0x8
+ *(.ARM.exidx* .gnu.linkonce.armexidx.*)
+ .ARM.exidx     0x00000000080039cc        0x8 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+                [!provide]                        PROVIDE (__exidx_end = .)
+
+.rodata         0x00000000080039d8      0x714
+ *(.lit)
+ *(.rodata .rodata.* .gnu.linkonce.r*)
+ .rodata        0x00000000080039d8       0x4a b__main.o
+                0x00000000080039e8                __gnat_version
+                0x0000000008003a14                __gnat_version_address
+                0x0000000008003a18                __gnat_ada_main_program_name
+ *fill*         0x0000000008003a22        0x2 
+ .rodata        0x0000000008003a24      0x10c D:\zvuk\obj\sound.o
+ .rodata        0x0000000008003b30        0xd D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+ *fill*         0x0000000008003b3d        0x3 
+ .rodata.ada__real_time__duration_units
+                0x0000000008003b40        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008003b40                ada__real_time__duration_units
+ *fill*         0x0000000008003b44        0x4 
+ .rodata.ada__real_time__tick
+                0x0000000008003b48        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008003b48                ada__real_time__tick
+ .rodata.ada__real_time__time_first
+                0x0000000008003b50        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008003b50                ada__real_time__time_first
+ .rodata.ada__real_time__time_last
+                0x0000000008003b58        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008003b58                ada__real_time__time_last
+ .rodata.ada__real_time__time_span_first
+                0x0000000008003b60        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008003b60                ada__real_time__time_span_first
+ .rodata.ada__real_time__time_span_last
+                0x0000000008003b68        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008003b68                ada__real_time__time_span_last
+ .rodata.ada__real_time__time_span_unit
+                0x0000000008003b70        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008003b70                ada__real_time__time_span_unit
+ .rodata.ada__real_time__time_span_zero
+                0x0000000008003b78        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000008003b78                ada__real_time__time_span_zero
+ .rodata        0x0000000008003b80        0xd D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-retide.o)
+ *fill*         0x0000000008003b8d        0x3 
+ .rodata        0x0000000008003b90        0xd D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+ *fill*         0x0000000008003b9d        0x3 
+ .rodata.system__bb__board_support__alarm_interrupt_id
+                0x0000000008003ba0        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008003ba0                system__bb__board_support__alarm_interrupt_id
+ .rodata.system__bb__board_support__interrupt_request_vector
+                0x0000000008003ba4        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008003ba4                system__bb__board_support__interrupt_request_vector
+ *fill*         0x0000000008003ba5        0x3 
+ .rodata.system__bb__board_support__nvic_priority_bits_position
+                0x0000000008003ba8        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008003ba8                system__bb__board_support__nvic_priority_bits_position
+ .rodata.system__bb__board_support__sys_tick_vector
+                0x0000000008003bac        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008003bac                system__bb__board_support__sys_tick_vector
+ *fill*         0x0000000008003bad        0x3 
+ .rodata.system__bb__board_support__tick_period
+                0x0000000008003bb0        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x0000000008003bb0                system__bb__board_support__tick_period
+ .rodata.system__bb__cpu_primitives__gnat_error_handler.str1.4
+                0x0000000008003bb4      0x16c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+ .rodata        0x0000000008003d20       0x30 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+ .rodata.system__bb__cpu_primitives__bus_fault_vector
+                0x0000000008003d50        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d50                system__bb__cpu_primitives__bus_fault_vector
+ .rodata.system__bb__cpu_primitives__hard_fault_vector
+                0x0000000008003d51        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d51                system__bb__cpu_primitives__hard_fault_vector
+ .rodata.system__bb__cpu_primitives__has_os_extensions
+                0x0000000008003d52        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d52                system__bb__cpu_primitives__has_os_extensions
+ .rodata.system__bb__cpu_primitives__has_vtor
+                0x0000000008003d53        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d53                system__bb__cpu_primitives__has_vtor
+ .rodata.system__bb__cpu_primitives__interrupt_request_vector
+                0x0000000008003d54        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d54                system__bb__cpu_primitives__interrupt_request_vector
+ .rodata.system__bb__cpu_primitives__is_armv6m
+                0x0000000008003d55        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d55                system__bb__cpu_primitives__is_armv6m
+ *fill*         0x0000000008003d56        0x2 
+ .rodata.system__bb__cpu_primitives__nl
+                0x0000000008003d58        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d58                system__bb__cpu_primitives__nl
+ .rodata.system__bb__cpu_primitives__nmi_vector
+                0x0000000008003d5a        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d5a                system__bb__cpu_primitives__nmi_vector
+ .rodata.system__bb__cpu_primitives__pend_sv_vector
+                0x0000000008003d5b        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d5b                system__bb__cpu_primitives__pend_sv_vector
+ .rodata.system__bb__cpu_primitives__priority_group
+                0x0000000008003d5c        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d5c                system__bb__cpu_primitives__priority_group
+ .rodata.system__bb__cpu_primitives__reset_vector
+                0x0000000008003d60        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d60                system__bb__cpu_primitives__reset_vector
+ .rodata.system__bb__cpu_primitives__sp_process
+                0x0000000008003d61        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d61                system__bb__cpu_primitives__sp_process
+ .rodata.system__bb__cpu_primitives__sv_call_vector
+                0x0000000008003d62        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d62                system__bb__cpu_primitives__sv_call_vector
+ .rodata.system__bb__cpu_primitives__sys_tick_vector
+                0x0000000008003d63        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d63                system__bb__cpu_primitives__sys_tick_vector
+ .rodata.system__bb__cpu_primitives__usage_fault_vector
+                0x0000000008003d64        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x0000000008003d64                system__bb__cpu_primitives__usage_fault_vector
+ *fill*         0x0000000008003d65        0x3 
+ .rodata.system__bb__interrupts__interrupt_wrapper.str1.4
+                0x0000000008003d68       0x19 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+ *fill*         0x0000000008003d81        0x3 
+ .rodata        0x0000000008003d84       0x18 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+ .rodata.system__bb__interrupts__no_interrupt
+                0x0000000008003d9c        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+                0x0000000008003d9c                system__bb__interrupts__no_interrupt
+ .rodata.system__bb__time__initial_composite_execution_time
+                0x0000000008003da0        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x0000000008003da0                system__bb__time__initial_composite_execution_time
+ .rodata.system__bb__time__periods_in_epoch
+                0x0000000008003da8        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x0000000008003da8                system__bb__time__periods_in_epoch
+ .rodata.system__bb__time__update_in_progress
+                0x0000000008003dac        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x0000000008003dac                system__bb__time__update_in_progress
+ .rodata.system__tasking__initialize.str1.4
+                0x0000000008003db0       0x3a D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+ *fill*         0x0000000008003dea        0x2 
+ .rodata        0x0000000008003dec        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+ .rodata.system__tasking__idle_priority
+                0x0000000008003df4        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x0000000008003df4                system__tasking__idle_priority
+ .rodata.system__tasking__null_task
+                0x0000000008003df8        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x0000000008003df8                system__tasking__null_task
+ .rodata.system__tasking__task_statesN
+                0x0000000008003dfc       0x22 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x0000000008003dfc                system__tasking__task_statesN
+ *fill*         0x0000000008003e1e        0x2 
+ .rodata.system__tasking__task_statesS
+                0x0000000008003e20      0x130 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x0000000008003e20                system__tasking__task_statesS
+ .rodata.task_statesG.0
+                0x0000000008003f50       0x21 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+ *fill*         0x0000000008003f71        0x3 
+ .rodata.task_statesP.3
+                0x0000000008003f74        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+ .rodata.task_statesT1.2
+                0x0000000008003f80        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+ .rodata.task_statesT2.1
+                0x0000000008003f84        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+ .rodata.system__bb__threads__null_thread_id
+                0x0000000008003f88        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x0000000008003f88                system__bb__threads__null_thread_id
+ .rodata.system__bb__threads__thread_statesN
+                0x0000000008003f8c        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x0000000008003f8c                system__bb__threads__thread_statesN
+ .rodata.system__bb__threads__thread_statesS
+                0x0000000008003f90       0x18 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x0000000008003f90                system__bb__threads__thread_statesS
+ .rodata.system__bb__timing_events__timing_eventB10s
+                0x0000000008003fa8       0x1c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x0000000008003fa8                system__bb__timing_events__timing_eventB10s
+ .rodata.system__bb__timing_events__timing_eventE6s
+                0x0000000008003fc4       0x25 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x0000000008003fc4                system__bb__timing_events__timing_eventE6s
+ *fill*         0x0000000008003fe9        0x3 
+ .rodata.system__bb__timing_events__timing_eventP
+                0x0000000008003fec        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x0000000008003fec                system__bb__timing_events__timing_eventP
+ .rodata.system__bb__timing_events__timing_eventR8s
+                0x0000000008003ff0        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x0000000008003ff0                system__bb__timing_events__timing_eventR8s
+ .rodata.system__bb__timing_events__timing_eventR8s___UNC
+                0x0000000008003ff4        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x0000000008003ff4                system__bb__timing_events__timing_eventR8s___UNC
+ .rodata.system__bb__timing_events__timing_eventT
+                0x0000000008004000       0x1c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x0000000008004000                system__bb__timing_events__timing_eventT
+ .rodata.system__bb__timing_events__timing_eventY
+                0x000000000800401c        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x000000000800401c                system__bb__timing_events__timing_eventY
+ .rodata.system__task_primitives__operations__idle_stack_size
+                0x0000000008004020        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x0000000008004020                system__task_primitives__operations__idle_stack_size
+ .rodata.__gnat_last_chance_handler.str1.4
+                0x0000000008004024       0x5a D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-elchha.o)
+ *fill*         0x000000000800407e        0x2 
+ .rodata        0x0000000008004080       0x18 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-elchha.o)
+ .rodata.ada__exceptions__null_id
+                0x0000000008004098        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+                0x0000000008004098                ada__exceptions__null_id
+ .rodata.ada__exceptions__empty_c_string___UNC
+                0x000000000800409c        0xc D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+                0x000000000800409c                ada__exceptions__empty_c_string___UNC
+ .rodata.ada__exceptions__empty_c_string
+                0x00000000080040a8        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+                0x00000000080040a8                ada__exceptions__empty_c_string
+ .rodata.system__parameters__c_malloc_linkname
+                0x00000000080040ac        0xd D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+                0x00000000080040ac                system__parameters__c_malloc_linkname
+ *fill*         0x00000000080040b9        0x3 
+ .rodata.system__parameters__default_stack_size
+                0x00000000080040bc        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+                0x00000000080040bc                system__parameters__default_stack_size
+ .rodata.system__parameters__garbage_collected
+                0x00000000080040c0        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+                0x00000000080040c0                system__parameters__garbage_collected
+ *fill*         0x00000000080040c1        0x3 
+ .rodata.system__parameters__minimum_stack_size
+                0x00000000080040c4        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+                0x00000000080040c4                system__parameters__minimum_stack_size
+ .rodata.system__parameters__no_abort
+                0x00000000080040c8        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+                0x00000000080040c8                system__parameters__no_abort
+ *fill*         0x00000000080040c9        0x3 
+ .rodata.system__parameters__runtime_default_sec_stack_size
+                0x00000000080040cc        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+                0x00000000080040cc                system__parameters__runtime_default_sec_stack_size
+ .rodata.system__parameters__stack_grows_down
+                0x00000000080040d0        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+                0x00000000080040d0                system__parameters__stack_grows_down
+ *fill*         0x00000000080040d1        0x3 
+ .rodata.system__parameters__unspecified_size
+                0x00000000080040d4        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+                0x00000000080040d4                system__parameters__unspecified_size
+ .rodata        0x00000000080040d8        0xd D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+ *fill*         0x00000000080040e5        0x3 
+ .rodata        0x00000000080040e8        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(setup_pll.o)
+                0x00000000080040ec                . = ALIGN (0x4)
+ *fill*         0x00000000080040e9        0x3 
+                0x00000000080040ec                __rom_end = .
+                0x00000000080040ec                __data_load = __rom_end
+
+.rel.dyn        0x00000000080040ec        0x0
+ .rel.iplt      0x00000000080040ec        0x0 main.o
+
+.data           0x0000000020000000      0x1e0 load address 0x00000000080040ec
+                0x0000000020000000                __data_start = .
+ *(.data .data.* .gnu.linkonce.d*)
+ .data          0x0000000020000000        0x0 main.o
+ .data          0x0000000020000000        0x2 b__main.o
+                0x0000000020000000                ada_main_E
+ .data          0x0000000020000002        0x2 D:\zvuk\obj\sound.o
+                0x0000000020000002                sound_E
+ .data          0x0000000020000004        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+ .data.ada__real_time_E
+                0x0000000020000004        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+                0x0000000020000004                ada__real_time_E
+ .data          0x0000000020000006        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-retide.o)
+ .data.ada__real_time__delays_E
+                0x0000000020000006        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-retide.o)
+                0x0000000020000006                ada__real_time__delays_E
+ .data          0x0000000020000008        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+ .data          0x0000000020000008        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+ .data          0x0000000020000008        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+ .data.system__bb__interrupts__interrupt_being_handled
+                0x0000000020000008        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+                0x0000000020000008                system__bb__interrupts__interrupt_being_handled
+ .data.system__bb__interrupts__interrupt_handlers_table
+                0x000000002000000c      0x14c D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+                0x000000002000000c                system__bb__interrupts__interrupt_handlers_table
+ .data          0x0000000020000158        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+ .data.__gnat_running_thread_table
+                0x0000000020000158        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x0000000020000158                __gnat_running_thread_table
+ .data.first_thread_table
+                0x000000002000015c        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x000000002000015c                first_thread_table
+ .data.system__bb__threads__queues__alarms_table
+                0x0000000020000160        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x0000000020000160                system__bb__threads__queues__alarms_table
+ .data.system__bb__threads__queues__global_list
+                0x0000000020000164        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+                0x0000000020000164                system__bb__threads__queues__global_list
+ .data          0x0000000020000168        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+ .data.system__bb__time__alarm_lock
+                0x0000000020000168        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x0000000020000168                system__bb__time__alarm_lock
+ *fill*         0x000000002000016a        0x6 
+ .data.system__bb__time__max_sleep
+                0x0000000020000170        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x0000000020000170                system__bb__time__max_sleep
+ .data.system__bb__time__pending_alarm
+                0x0000000020000178        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x0000000020000178                system__bb__time__pending_alarm
+ .data.system__bb__time__scheduling_event_hook
+                0x0000000020000180        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x0000000020000180                system__bb__time__scheduling_event_hook
+ .data.system__bb__time__software_clock
+                0x0000000020000184        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+                0x0000000020000184                system__bb__time__software_clock
+ .data          0x000000002000018c        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bcpcst.o)
+ .data          0x000000002000018c        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+ .data.__gl_main_cpu
+                0x000000002000018c        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x000000002000018c                __gl_main_cpu
+ .data.__gl_main_priority
+                0x0000000020000190        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x0000000020000190                __gl_main_priority
+ .data.system__tasking__fall_back_handler
+                0x0000000020000194        0x8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+                0x0000000020000194                system__tasking__fall_back_handler
+ .data.system__tasking__initialized
+                0x000000002000019c        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+ .data          0x000000002000019d        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(handler.o)
+ .data          0x000000002000019d        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbprot.o)
+ *fill*         0x000000002000019d        0x3 
+ .data.system__bb__protection__wakeup_served_entry_callback
+                0x00000000200001a0        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbprot.o)
+                0x00000000200001a0                system__bb__protection__wakeup_served_entry_callback
+ .data          0x00000000200001a4        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+ .data.system__bb__threads__initialized
+                0x00000000200001a4        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+                0x00000000200001a4                system__bb__threads__initialized
+ .data          0x00000000200001a5        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+ *fill*         0x00000000200001a5        0x1 
+ .data.system__bb__timing_events_E
+                0x00000000200001a6        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x00000000200001a6                system__bb__timing_events_E
+ .data.system__bb__timing_events__events_table
+                0x00000000200001a8        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+                0x00000000200001a8                system__bb__timing_events__events_table
+ .data          0x00000000200001ac        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+ .data.system__task_primitives__operations__environment_task
+                0x00000000200001ac        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x00000000200001ac                system__task_primitives__operations__environment_task
+ .data          0x00000000200001b0        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+ .data.system__tasking__debug_E
+                0x00000000200001b0        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+                0x00000000200001b0                system__tasking__debug_E
+ *fill*         0x00000000200001b2        0x2 
+ .data.system__tasking__debug__first_task
+                0x00000000200001b4        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+                0x00000000200001b4                system__tasking__debug__first_task
+ .data.system__tasking__debug__last_task
+                0x00000000200001b8        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+                0x00000000200001b8                system__tasking__debug__last_task
+ .data          0x00000000200001bc        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-elchha.o)
+ .data.ada__exceptions__last_chance_handler_E
+                0x00000000200001bc        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-elchha.o)
+                0x00000000200001bc                ada__exceptions__last_chance_handler_E
+ .data          0x00000000200001be        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+ .data.ada__exceptions_E
+                0x00000000200001be        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+                0x00000000200001be                ada__exceptions_E
+ .data          0x00000000200001c0        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(breakpoint_handler-cortexm.o)
+ .data          0x00000000200001c0        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(g-io.o)
+ .data.gnat__io_E
+                0x00000000200001c0        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(g-io.o)
+                0x00000000200001c0                gnat__io_E
+ .data          0x00000000200001c2        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-imgint.o)
+ .data.system__img_int_E
+                0x00000000200001c2        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-imgint.o)
+                0x00000000200001c2                system__img_int_E
+ .data          0x00000000200001c4        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-macres.o)
+ .data.system__machine_reset_E
+                0x00000000200001c4        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-macres.o)
+                0x00000000200001c4                system__machine_reset_E
+ .data          0x00000000200001c6        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memcop.o)
+ .data.system__memory_copy_E
+                0x00000000200001c6        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memcop.o)
+                0x00000000200001c6                system__memory_copy_E
+ .data          0x00000000200001c8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memset.o)
+ .data.system__memory_set_E
+                0x00000000200001c8        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memset.o)
+                0x00000000200001c8                system__memory_set_E
+ .data          0x00000000200001ca        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+ .data.system__parameters_E
+                0x00000000200001ca        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+                0x00000000200001ca                system__parameters_E
+ .data          0x00000000200001cc        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+ .data.system__secondary_stack_E
+                0x00000000200001cc        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+                0x00000000200001cc                system__secondary_stack_E
+ *fill*         0x00000000200001ce        0x2 
+ .data.system__secondary_stack__num_of_assigned_stacks
+                0x00000000200001d0        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+                0x00000000200001d0                system__secondary_stack__num_of_assigned_stacks
+ .data          0x00000000200001d4        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o)
+ .data.system__text_io_E
+                0x00000000200001d4        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o)
+                0x00000000200001d4                system__text_io_E
+ .data.system__text_io__initialized
+                0x00000000200001d6        0x1 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o)
+                0x00000000200001d6                system__text_io__initialized
+ .data          0x00000000200001d7        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(start-rom.o)
+ .data          0x00000000200001d7        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-semiho.o)
+ *fill*         0x00000000200001d7        0x1 
+ .data.system__semihosting_E
+                0x00000000200001d8        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-semiho.o)
+                0x00000000200001d8                system__semihosting_E
+ .data.system__semihosting__buffer_index
+                0x00000000200001da        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-semiho.o)
+ .data          0x00000000200001dc        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(setup_pll.o)
+ .data.setup_pll_E
+                0x00000000200001dc        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(setup_pll.o)
+                0x00000000200001dc                setup_pll_E
+ .data          0x00000000200001de        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(start-common.o)
+ .data          0x00000000200001de        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-bbmcpa.o)
+ .data.system__bb__mcu_parameters_E
+                0x00000000200001de        0x2 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-bbmcpa.o)
+                0x00000000200001de                system__bb__mcu_parameters_E
+ .data          0x00000000200001e0        0x0 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_ldivmod.o)
+ .data          0x00000000200001e0        0x0 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .data          0x00000000200001e0        0x0 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+ .data          0x00000000200001e0        0x0 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_dvmd_tls.o)
+                0x00000000200001e0                . = ALIGN (0x4)
+                0x00000000200001e0                __data_end = .
+                0x0000000000000078                __data_words = ((__data_end - __data_start) >> 0x2)
+                0x00000000080042cc                __ccmdata_load = (__rom_end + (__data_words << 0x2))
+
+.igot.plt       0x00000000200001e0        0x0 load address 0x00000000080042cc
+ .igot.plt      0x00000000200001e0        0x0 main.o
+
+.ccmdata        0x0000000010000000        0x0 load address 0x00000000080042cc
+                0x0000000010000000                __ccmdata_start = .
+ *(.ccmdata .ccmdata.*)
+                0x0000000010000000                . = ALIGN (0x4)
+                0x0000000010000000                __ccmdata_end = .
+                0x0000000000000000                __ccmdata_words = ((__ccmdata_end - __ccmdata_start) >> 0x2)
+
+.bss            0x00000000200001e0     0x2468 load address 0x00000000080042d0
+                0x00000000200001e0                . = ALIGN (0x8)
+                0x00000000200001e0                __bss_start = .
+ *(.bss .bss.*)
+ .bss           0x00000000200001e0        0x0 main.o
+ .bss           0x00000000200001e0      0x210 b__main.o
+ .bss           0x00000000200003f0        0x0 D:\zvuk\obj\sound.o
+ .bss           0x00000000200003f0        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+ .bss           0x00000000200003f0        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-retide.o)
+ .bss           0x00000000200003f0        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+ .bss.__gnat_alarm_time
+                0x00000000200003f0        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x00000000200003f0                __gnat_alarm_time
+ .bss.system__bb__board_support__next_tick_time
+                0x00000000200003f4        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+                0x00000000200003f4                system__bb__board_support__next_tick_time
+ .bss           0x00000000200003f8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+ .bss.__gnat_bb_exception_handlers
+                0x00000000200003f8       0x44 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+                0x00000000200003f8                __gnat_bb_exception_handlers
+ .bss           0x000000002000043c        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+ .bss.interrupt_stack_table
+                0x000000002000043c        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+                0x000000002000043c                interrupt_stack_table
+ .bss           0x0000000020000440        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+ .bss           0x0000000020000440        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+ .bss           0x0000000020000440        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bcpcst.o)
+ .bss           0x0000000020000440        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+ .bss.system__tasking__environment_task
+                0x0000000020000440       0xb8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+ .bss           0x00000000200004f8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(handler.o)
+ .bss           0x00000000200004f8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbprot.o)
+ .bss           0x00000000200004f8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+ .bss           0x00000000200004f8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+ .bss           0x00000000200004f8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+ .bss.__gnat_idle_stack_table
+                0x00000000200004f8        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x00000000200004f8                __gnat_idle_stack_table
+ *fill*         0x00000000200004fc        0x4 
+ .bss.system__task_primitives__operations__idle_stacks
+                0x0000000020000500      0x800 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x0000000020000500                system__task_primitives__operations__idle_stacks
+ .bss.system__task_primitives__operations__idle_tasks
+                0x0000000020000d00       0xb8 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+                0x0000000020000d00                system__task_primitives__operations__idle_tasks
+ .bss           0x0000000020000db8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+ .bss           0x0000000020000db8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-elchha.o)
+ .bss           0x0000000020000db8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+ .bss           0x0000000020000db8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(breakpoint_handler-cortexm.o)
+ .bss           0x0000000020000db8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(g-io.o)
+ .bss           0x0000000020000db8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-imgint.o)
+ .bss           0x0000000020000db8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-macres.o)
+ .bss           0x0000000020000db8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memcop.o)
+ .bss           0x0000000020000db8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memset.o)
+ .bss           0x0000000020000db8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+ .bss           0x0000000020000db8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+ .bss.__gnat_binder_ss_count
+                0x0000000020000db8        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+                0x0000000020000db8                __gnat_binder_ss_count
+ .bss.__gnat_default_ss_pool
+                0x0000000020000dbc        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+                0x0000000020000dbc                __gnat_default_ss_pool
+ .bss.__gnat_default_ss_size
+                0x0000000020000dc0        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+                0x0000000020000dc0                __gnat_default_ss_size
+ .bss.system__secondary_stack__ss_pool
+                0x0000000020000dc4        0x4 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+                0x0000000020000dc4                system__secondary_stack__ss_pool
+ .bss           0x0000000020000dc8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o)
+ .bss           0x0000000020000dc8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(start-rom.o)
+ .bss           0x0000000020000dc8        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-semiho.o)
+ .bss.system__semihosting__buffer
+                0x0000000020000dc8       0x80 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-semiho.o)
+ .bss           0x0000000020000e48        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(setup_pll.o)
+ .bss           0x0000000020000e48        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(start-common.o)
+ .bss           0x0000000020000e48        0x0 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-bbmcpa.o)
+ .bss           0x0000000020000e48        0x0 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_ldivmod.o)
+ .bss           0x0000000020000e48        0x0 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x0000000020000e48        0x0 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+ .bss           0x0000000020000e48        0x0 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_dvmd_tls.o)
+ *(COMMON)
+                0x0000000020000e48                . = ALIGN (0x8)
+                0x0000000020000e48                __bss_end = .
+                0x0000000020000e48                __interrupt_stack_start = .
+ *(.interrupt_stacks)
+ .interrupt_stacks
+                0x0000000020000e48      0x800 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+                0x0000000020000e48                system__bb__interrupts__interrupt_stacks
+                0x0000000020001648                . = ALIGN (0x8)
+                0x0000000020001648                __interrupt_stack_end = .
+                0x0000000020001648                __stack_start = .
+                0x0000000020002648                . = (. + DEFINED (__stack_size)?__stack_size:_DEFAULT_STACK_SIZE)
+ *fill*         0x0000000020001648     0x1000 
+                0x0000000020002648                . = ALIGN (0x8)
+                0x0000000020002648                __stack_end = .
+                0x0000000020002648                _end = .
+                0x0000000020002648                __heap_start = .
+                0x0000000020020000                __heap_end = (ORIGIN (sram_bs) + LENGTH (sram_bs))
+                0x000000000000031a                __bss_words = ((__bss_end - __bss_start) >> 0x2)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000      0x120
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000       0x20 main.o
+ .debug_aranges
+                0x0000000000000020       0x20 b__main.o
+ .debug_aranges
+                0x0000000000000040       0x20 D:\zvuk\obj\sound.o
+ .debug_aranges
+                0x0000000000000060       0x20 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+ .debug_aranges
+                0x0000000000000080       0x20 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+ .debug_aranges
+                0x00000000000000a0       0x20 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_ldivmod.o)
+ .debug_aranges
+                0x00000000000000c0       0x20 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_aranges
+                0x00000000000000e0       0x20 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_aranges
+                0x0000000000000100       0x20 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_dvmd_tls.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000     0x1a01
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x0000000000000000       0x3c main.o
+ .debug_info    0x000000000000003c      0x3e2 b__main.o
+ .debug_info    0x000000000000041e      0x568 D:\zvuk\obj\sound.o
+ .debug_info    0x0000000000000986      0x68a D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+ .debug_info    0x0000000000001010      0x268 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+ .debug_info    0x0000000000001278       0x26 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_ldivmod.o)
+ .debug_info    0x000000000000129e       0x26 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_info    0x00000000000012c4      0x717 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_info    0x00000000000019db       0x26 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_dvmd_tls.o)
+
+.debug_abbrev   0x0000000000000000      0x9f3
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000       0x2e main.o
+ .debug_abbrev  0x000000000000002e      0x213 b__main.o
+ .debug_abbrev  0x0000000000000241      0x21c D:\zvuk\obj\sound.o
+ .debug_abbrev  0x000000000000045d      0x24e D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+ .debug_abbrev  0x00000000000006ab      0x1a9 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+ .debug_abbrev  0x0000000000000854       0x14 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_ldivmod.o)
+ .debug_abbrev  0x0000000000000868       0x14 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_abbrev  0x000000000000087c      0x163 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_abbrev  0x00000000000009df       0x14 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_dvmd_tls.o)
+
+.debug_line     0x0000000000000000      0xd92
+ *(.debug_line)
+ .debug_line    0x0000000000000000       0x4e main.o
+ .debug_line    0x000000000000004e       0xf7 b__main.o
+ .debug_line    0x0000000000000145      0x272 D:\zvuk\obj\sound.o
+ .debug_line    0x00000000000003b7      0x1ba D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+ .debug_line    0x0000000000000571      0x10f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+ .debug_line    0x0000000000000680       0x85 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_ldivmod.o)
+ .debug_line    0x0000000000000705       0x67 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_line    0x000000000000076c      0x5bf d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_line    0x0000000000000d2b       0x67 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_dvmd_tls.o)
+
+.debug_frame    0x0000000000000000      0x2e0
+ *(.debug_frame)
+ .debug_frame   0x0000000000000000       0x2c main.o
+ .debug_frame   0x000000000000002c       0x98 b__main.o
+ .debug_frame   0x00000000000000c4      0x118 D:\zvuk\obj\sound.o
+ .debug_frame   0x00000000000001dc       0x38 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+ .debug_frame   0x0000000000000214       0x28 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+ .debug_frame   0x000000000000023c       0x44 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_ldivmod.o)
+ .debug_frame   0x0000000000000280       0x2c d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x00000000000002ac       0x34 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+
+.debug_str      0x0000000000000000     0x241c
+ *(.debug_str)
+ .debug_str     0x0000000000000000      0x1a8 main.o
+                                        0x1ad (size before relaxing)
+ .debug_str     0x00000000000001a8      0x61b b__main.o
+                                        0x671 (size before relaxing)
+ .debug_str     0x00000000000007c3      0x539 D:\zvuk\obj\sound.o
+                                        0x723 (size before relaxing)
+ .debug_str     0x0000000000000cfc      0xc1e D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+                                        0xe6f (size before relaxing)
+ .debug_str     0x000000000000191a      0x47a D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+                                        0x57b (size before relaxing)
+ .debug_str     0x0000000000001d94       0x96 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_ldivmod.o)
+ .debug_str     0x0000000000001e2a       0x96 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_str     0x0000000000001e2a      0x5bb d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+                                        0x64d (size before relaxing)
+ .debug_str     0x00000000000023e5       0x37 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_dvmd_tls.o)
+                                         0x9a (size before relaxing)
+
+.debug_loc      0x0000000000000000     0x1024
+ *(.debug_loc)
+ .debug_loc     0x0000000000000000       0x50 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+ .debug_loc     0x0000000000000050      0xfd4 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges   0x0000000000000000      0x110
+ *(.debug_ranges)
+ .debug_ranges  0x0000000000000000       0x10 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+ .debug_ranges  0x0000000000000010       0x10 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+ .debug_ranges  0x0000000000000020       0xf0 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+
+.comment        0x0000000000000000       0x3e
+ .comment       0x0000000000000000       0x3e main.o
+                                         0x3f (size before relaxing)
+ .comment       0x000000000000003e       0x3f b__main.o
+ .comment       0x000000000000003e       0x3f D:\zvuk\obj\sound.o
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-retide.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bcpcst.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbprot.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-elchha.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(g-io.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-imgint.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-macres.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memcop.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memset.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-semiho.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(setup_pll.o)
+ .comment       0x000000000000003e       0x3f D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-bbmcpa.o)
+ .comment       0x000000000000003e       0x3f d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+
+.ARM.attributes
+                0x0000000000000000       0x32
+ .ARM.attributes
+                0x0000000000000000       0x32 main.o
+ .ARM.attributes
+                0x0000000000000032       0x32 b__main.o
+ .ARM.attributes
+                0x0000000000000064       0x32 D:\zvuk\obj\sound.o
+ .ARM.attributes
+                0x0000000000000096       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-reatim.o)
+ .ARM.attributes
+                0x00000000000000c8       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(a-retide.o)
+ .ARM.attributes
+                0x00000000000000fa       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbbosu.o)
+ .ARM.attributes
+                0x000000000000012c       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbcppr.o)
+ .ARM.attributes
+                0x000000000000015e       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbinte.o)
+ .ARM.attributes
+                0x0000000000000190       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthqu.o)
+ .ARM.attributes
+                0x00000000000001c2       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtime.o)
+ .ARM.attributes
+                0x00000000000001f4       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bcpcst.o)
+ .ARM.attributes
+                0x0000000000000226       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taskin.o)
+ .ARM.attributes
+                0x0000000000000258       0x25 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(handler.o)
+ .ARM.attributes
+                0x000000000000027d       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbprot.o)
+ .ARM.attributes
+                0x00000000000002af       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbthre.o)
+ .ARM.attributes
+                0x00000000000002e1       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-bbtiev.o)
+ .ARM.attributes
+                0x0000000000000313       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-taprop.o)
+ .ARM.attributes
+                0x0000000000000345       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnarl.a(s-tasdeb.o)
+ .ARM.attributes
+                0x0000000000000377       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-elchha.o)
+ .ARM.attributes
+                0x00000000000003a9       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(a-except.o)
+ .ARM.attributes
+                0x00000000000003db       0x25 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(breakpoint_handler-cortexm.o)
+ .ARM.attributes
+                0x0000000000000400       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(g-io.o)
+ .ARM.attributes
+                0x0000000000000432       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-imgint.o)
+ .ARM.attributes
+                0x0000000000000464       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-macres.o)
+ .ARM.attributes
+                0x0000000000000496       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memcop.o)
+ .ARM.attributes
+                0x00000000000004c8       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-memset.o)
+ .ARM.attributes
+                0x00000000000004fa       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-parame.o)
+ .ARM.attributes
+                0x000000000000052c       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-secsta.o)
+ .ARM.attributes
+                0x000000000000055e       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-textio.o)
+ .ARM.attributes
+                0x0000000000000590       0x25 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(start-rom.o)
+ .ARM.attributes
+                0x00000000000005b5       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-semiho.o)
+ .ARM.attributes
+                0x00000000000005e7       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(setup_pll.o)
+ .ARM.attributes
+                0x0000000000000619       0x25 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(start-common.o)
+ .ARM.attributes
+                0x000000000000063e       0x32 D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a(s-bbmcpa.o)
+ .ARM.attributes
+                0x0000000000000670       0x1e d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_ldivmod.o)
+ .ARM.attributes
+                0x000000000000068e       0x1e d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x00000000000006ac       0x34 d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x00000000000006e0       0x1e d:/gnat/2021-arm-elf/bin/../lib/gcc/arm-eabi/10.3.1/thumb/v7e-m/fpv4-sp/hard\libgcc.a(_dvmd_tls.o)
+
+.gnu.attributes
+ *(.gnu.attributes)
+
+/DISCARD/
+ *(.note.GNU-stack)
+ *(.gnu_debuglink)
+ *(.gnu.lto_*)
+OUTPUT(main elf32-littlearm)
+LOAD linker stubs

@@ -1,0 +1,29 @@
+V "GNAT Lib v2021"
+M P W=b
+A -O0
+A -gnatA
+A --RTS=D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\
+A -mlittle-endian
+A -mfloat-abi=hard
+A -mcpu=cortex-m4
+A -mfpu=fpv4-sp-d16
+A -mthumb
+A -g
+A -g
+A -gnatwa
+A -gnatQ
+A -march=armv7e-m+fp
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U test%b		test.adb		40178906 NE OO SU
+
+D system.ads		20210520153140 8fcf39fb system%s
+D test.adb		20260525164026 40178906 test%b
+G a e
+G c Z b b [test standard 1 11 none]
+X 2 test.adb
+1U11*Test 1b11 4l5 4t9
+

@@ -1,0 +1,126 @@
+V "GNAT Lib v2021"
+A -O0
+A -gnatA
+A --RTS=D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\
+A -mlittle-endian
+A -mfloat-abi=hard
+A -mcpu=cortex-m4
+A -mfpu=fpv4-sp-d16
+A -mthumb
+A -g
+A -g
+A -gnatwa
+A -gnatQ
+A -march=armv7e-m+fp
+P DB LC TF  ZX
+
+RN
+RV NO_DELAY
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_OBSOLESCENT_FEATURES
+
+U sound%b		sound.adb		e75818fe NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.real_time%s	a-reatim.adb		a-reatim.ali
+Z ada.real_time.delays%s  a-retide.adb		a-retide.ali
+W interfaces%s		interfac.ads		interfac.ali
+W system%s		system.ads		system.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+
+U sound%s		sound.ads		b514830d EE NE OO PK
+
+D ada.ads		20210520153140 76789da1 ada%s
+D a-reatim.ads		20210520153140 cfe92427 ada.real_time%s
+D a-retide.ads		20210520153140 081cdaa4 ada.real_time.delays%s
+D interfac.ads		20210520153140 edec285f interfaces%s
+D i-stm32.ads		20210520153140 4d2e1e9b interfaces.stm32%s
+D i-stm32-pwr.ads	20210520153140 10ed2a13 interfaces.stm32.pwr%s
+D sound.ads		20260527103232 b514830d sound%s
+D sound.adb		20260527104054 ff86ae70 sound%b
+D system.ads		20210520153140 8fcf39fb system%s
+D s-bb.ads		20210520153140 09e072ae system.bb%s
+D s-bbbopa.ads		20210520153140 95d97b26 system.bb.board_parameters%s
+D s-bbbosu.ads		20210520153140 0f820a2a system.bb.board_support%s
+D s-bbcppr.ads		20210520153140 ac5bcd4d system.bb.cpu_primitives%s
+D s-bbinte.ads		20210520153140 c88d39da system.bb.interrupts%s
+D s-bbmcpa.ads		20210520153140 c4c55388 system.bb.mcu_parameters%s
+D s-bbpara.ads		20210520153140 f29639f9 system.bb.parameters%s
+D s-bbthre.ads		20210520153140 c94b446f system.bb.threads%s
+D s-bbthqu.ads		20210520153140 cd23d79e system.bb.threads.queues%s
+D s-bbtime.ads		20210520153140 ad086247 system.bb.time%s
+D s-imagei.ads		20210520153140 0d3f86a7 system.image_i%s
+D s-imgint.ads		20210520153140 bdb6f5ec system.img_int%s
+D s-multip.ads		20210520153140 f33e0e35 system.multiprocessors%s
+D s-osinte.ads		20210520153140 229b14dd system.os_interface%s
+D s-stm32.ads		20210520153140 ea0d68d9 system.stm32%s
+D s-stoele.ads		20210520153140 2dc34a04 system.storage_elements%s
+G a e
+G c Z s b [initialize_sound sound 2 14 none]
+G c Z s b [play_tone sound 3 14 none]
+G c Z s b [stop_sound sound 4 14 none]
+G c Z s b [play_melody sound 5 14 none]
+G c Z b b [init_uart sound 17 14 none]
+G c Z b b [uart_send_char sound 28 14 none]
+G c Z b b [uart_send_string sound 36 14 none]
+X 1 ada.ads
+16K9*Ada 20e8 8|3r6 3r25
+X 2 a-reatim.ads
+40K13*Real_Time 181e18 8|3w10 3r29
+50M9*Time<19|46M9> 8|55r25 86r20
+60I9*Time_Span<19|81I9> 8|85r29
+67V13*Clock{50M9}<19|134p13> 8|62s20 89s20
+71V14*"+"{50M9} 8|65s33 92s33
+125V13*Microseconds{60I9} 8|65s35
+127V13*Milliseconds{60I9} 8|85s42
+X 4 interfac.ads
+38K9*Interfaces 231e15 8|1w6 1r22
+79M9*Unsigned_32 8|6r18 7r18 8r18 10r19 11r19 12r19 13r19 14r19 15r19
+139V13*Shift_Left{79M9} 8|19s37 20s43 20s65 21s43 21s65 22s41 22s67 23s41
+. 23s68 25s21 25s43 25s64 30s28
+X 7 sound.ads
+1K9*Sound 6l5 6e10 8|4b14 98l5 98t10
+2U14*Initialize_Sound 8|43b14 49l8 49t24
+3U14*Play_Tone 3>25 3>47 8|51b14 69l8 69t17 91s10
+3i25 Frequency{positive} 8|51b25 52r58 58r41
+3i47 Duration_Ms{natural} 8|51b47 54r46 59r40
+4U14*Stop_Sound 8|71b14 75l8 75t18
+5U14*Play_Melody 8|77b14 96l8 96t19
+X 8 sound.adb
+6m4 RCC_AHB1ENR{4|79M9} 45m7 45r22
+7m4 GPIOA_MODER{4|79M9} 20m7 20r23 21m7 21r23 46m7 46r23
+8m4 GPIOA_ODR{4|79M9} 64m10 64r23 68m7 68r20 73m7 73r20
+10m4 RCC_APB1ENR{4|79M9} 19m7 19r22
+11m4 GPIOA_AFRL{4|79M9} 22m7 22r22 23m7 23r22
+12m4 USART2_SR{4|79M9} 30r14
+13m4 USART2_DR{4|79M9} 33m7
+14m4 USART2_BRR{4|79M9} 24m7
+15m4 USART2_CR1{4|79M9} 25m7
+17U14 Init_UART 17b14 26l8 26t17 47s7
+28U14 UART_Send_Char 28b14 28>30 34l8 34t22 39s10
+28e30 C{character} 33r35
+36U14 UART_Send_String 36b14 36>32 41l8 41t24 48s7 57s7 58s7 59s7 60s7 74s7
+. 88s7 95s7
+36a32 S{string} 38r16 39r26
+38i11 I{integer} 39r29
+52i7 Period_us{positive} 53r46 54r68
+53i7 Half_period_us{positive} 65r49
+54i7 Total_Periods{natural} 60r40 63r27
+55m7 Next_Time{2|50M9} 62m7 65m10 65r23 66r22
+63i11 Elapsed{integer}
+78R12 Note 81e17 82r41
+79i10 Freq{positive} 91r23
+80i10 Dur{natural} 91r31
+82a7 Melody(78R12) 90r16
+85i7 Pause_Time{2|60I9} 92r35
+86m7 Next_Time{2|50M9} 89m7 92m10 92r23 93r22
+90r11 N=90:16{78R12} 91r21 91r29
+X 9 system.ads
+60K9*System 8|2w6 6r46 7r46 8r46 10r47 11r47 12r47 13r47 14r47 15r47 9|174e11
+90M9*Address 8|6r46 7r46 8r46 10r47 11r47 12r47 13r47 14r47 15r47
+X 19 s-bbtime.ads
+46M9*Time
+81I9*Time_Span<long_long_integer>
+

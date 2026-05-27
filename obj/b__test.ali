@@ -1,0 +1,52 @@
+V "GNAT Lib v2021"
+A -O0
+A -gnatA
+A --RTS=D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\
+A -mfloat-abi=hard
+A -mfpu=fpv4-sp-d16
+A -gnatA
+A -gnatWb
+A -gnatiw
+A -gnatws
+A -mlittle-endian
+A -mfloat-abi=hard
+A -mcpu=cortex-m4
+A -mfpu=fpv4-sp-d16
+A -mthumb
+A -g
+A -g
+A -march=armv7e-m+fp
+P DB ZX
+
+RN
+RR NO_EXCEPTION_PROPAGATION
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLEMENTATION_RESTRICTIONS
+RV NO_OBSOLESCENT_FEATURES
+
+U ada_main%b		b__test.adb		0357b343 NE OO PK IL
+Z system%s		system.ads		system.ali
+
+U ada_main%s		b__test.ads		ac6d5bf3 EE NE OO PK IL
+W system%s		system.ads		system.ali
+
+D b__test.ads		20260525164030 23a26208 ada_main%s
+D b__test.adb		20260525164030 20f5d14b ada_main%b
+D system.ads		20210520153140 8fcf39fb system%s
+G a e
+G c Z s b [adainit ada_main 18 14 none]
+G c Z s b [main ada_main 21 14 none]
+X 1 b__test.ads
+5K9*ada_main 29l5 29e13 2|7b14 38l5 38t13
+8a4*GNAT_Version{string} 10r22 12r54
+12m4*GNAT_Version_Address{3|90M9} 13r22
+15a4*Ada_Main_Program_Name{string} 16r22 2|21r52
+18U14*adainit 19i<c,adainit>22 2|11b14 15l8 15t15 25s7
+21U14*main 22i<c,main>22 2|20b14 27t7
+X 2 b__test.adb
+17U14 Ada_Main_Program 18b<ada,_ada_test>24 26s7
+21m7 Ensure_Reference{3|90M9} 22r24
+X 3 system.ads
+60K9*System 1|4w6 12r36 2|21r34 3|174e11
+90M9*Address 1|12r43 2|21r41
+

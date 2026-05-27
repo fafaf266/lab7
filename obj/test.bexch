@@ -1,0 +1,18 @@
+[GENERATED OBJECT FILE]
+b__test.o
+[PROJECT FILES]
+D:\zvuk\zvuk.gpr
+20260525164012 17d4a297e4c7e6bcf9a1d77769eebdd1
+[BOUND OBJECT FILES]
+D:\zvuk\obj\test.o
+[GENERATED SOURCE FILES]
+b__test.ads
+b__test.adb
+b__test.ali
+[RESULTING OPTIONS]
+-LD:\zvuk\obj\
+-LD:\zvuk\obj\
+-LD:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\
+-static
+-static-libgcc
+D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\adalib\libgnat.a

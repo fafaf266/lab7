@@ -1,0 +1,106 @@
+<?xml version="1.0"?>
+<Locations >
+  <Project>
+    <vfs_file>D:\zvuk\zvuk.gpr</vfs_file>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\button.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\button.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\main.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\main.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 11" line=" 98" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+    <file_marker current="true" column=" 56" line=" 52" >
+      <vfs_project>D:\zvuk\zvuk.gpr</vfs_project>
+      <vfs_file>D:\zvuk\src\sound.adb</vfs_file>
+    </file_marker>
+  </Project>
+</Locations>

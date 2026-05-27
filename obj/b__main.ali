@@ -1,0 +1,76 @@
+V "GNAT Lib v2021"
+A -O0
+A -gnatA
+A --RTS=D:\gnat\2021-arm-elf\arm-eabi\lib\gnat\ravenscar-sfp-stm32f4\
+A -mfloat-abi=hard
+A -mfpu=fpv4-sp-d16
+A -gnatA
+A -gnatWb
+A -gnatiw
+A -gnatws
+A -mlittle-endian
+A -mfloat-abi=hard
+A -mcpu=cortex-m4
+A -mfpu=fpv4-sp-d16
+A -mthumb
+A -g
+A -g
+A -march=armv7e-m+fp
+P DB ZX
+
+RN
+RR NO_EXCEPTION_PROPAGATION
+RV NO_DEFAULT_INITIALIZATION
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLEMENTATION_RESTRICTIONS
+RV NO_IMPLICIT_LOOPS
+RV NO_ELABORATION_CODE
+RV NO_OBSOLESCENT_FEATURES
+
+U ada_main%b		b__main.adb		4bd916f7 OO PK IL
+Z system%s		system.ads		system.ali
+
+U ada_main%s		b__main.ads		1c4fce12 EE NE OO PK IL
+W system%s		system.ads		system.ali
+W system.parameters%s	s-parame.adb		s-parame.ali
+W system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+
+D b__main.ads		20260527104100 4bb2067a ada_main%s
+D b__main.adb		20260527104100 006b108d ada_main%b
+D system.ads		20210520153140 8fcf39fb system%s
+D s-parame.ads		20210520153140 8e90778f system.parameters%s
+D s-secsta.ads		20210520153140 56a2861c system.secondary_stack%s
+D s-stoele.ads		20210520153140 2dc34a04 system.storage_elements%s
+G a e
+G c Z s b [adainit ada_main 20 14 none]
+G c Z s b [main ada_main 23 14 none]
+G c Z b b [Tsec_default_sized_stacksBIP ada_main 12 4 none]
+G c Z b b [ada_main_program ada_main 38 14 none]
+X 1 b__main.ads
+7K9*ada_main 97l5 97e13 2|7b14 61l5 61t13
+10a4*GNAT_Version{string} 12r22 14r54
+14m4*GNAT_Version_Address{3|90M9} 15r22
+17a4*Ada_Main_Program_Name{string} 18r22 2|42r52
+20U14*adainit 21i<c,adainit>22 2|15b14 36l8 36t15 46s7
+23U14*main 24i<c,main>22 2|41b14 48t7
+X 2 b__main.adb
+9i4 E07{short_integer} 9m45 9r45 34m7 34r14
+10i4 E04{short_integer} 10m45 10r45 35m7 35r14
+12a4 Sec_Default_Sized_Stacks(5|43R9) 30m32 30r32
+16i7*Binder_Sec_Stacks_Count{natural} 17m27 17r27 29m7
+19i7*Default_Secondary_Stack_Size{4|56I9} 20m25 20r25 28m7
+21m7*Default_Sized_SS_Pool{3|90M9} 22m27 22r27 30m7
+38U14 Ada_Main_Program 39b<ada,_ada_main>24 47s7
+42m7 Ensure_Reference{3|90M9} 43r24
+X 3 system.ads
+60K9*System 1|4w6 5r6 6r6 14r36 2|12r57 12r90 19r38 21r31 28r39 42r34 3|174e11
+90M9*Address 1|14r43 2|21r38 42r41
+X 4 s-parame.ads
+49K16*Parameters 1|5w13 2|12r97 19r45 28r46 4|173e22
+56I9*Size_Type<integer> 2|19r56
+87i4*Runtime_Default_Sec_Stack_Size{56I9} 2|12r108 28r57
+X 5 s-secsta.ads
+37K16*Secondary_Stack 1|6w13 2|12r64 5|154e27
+43R9*SS_Stack 2|12r80 5|119e14
+
